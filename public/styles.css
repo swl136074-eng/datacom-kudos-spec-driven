@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #f4f6f9; color: #16233a; }
+header { background: #0b2d5c; color: #fff; padding: 1rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
+h1 { margin: 0; font-size: 1.25rem; }
+main { max-width: 1024px; margin: 1.5rem auto; padding: 0 1rem; }
+.card { background: #fff; border-radius: 10px; padding: 1.25rem; box-shadow: 0 2px 8px rgba(11,45,92,.08); }
+.grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 1rem; }
+label { display: block; margin-bottom: .75rem; font-weight: 600; }
+input, select, textarea { width: 100%; padding: .55rem; margin-top: .25rem; border: 1px solid #cbd5e1; border-radius: 6px; font: inherit; }
+textarea { min-height: 110px; resize: vertical; }
+button { background: #0b2d5c; color: #fff; border: 0; border-radius: 6px; padding: .6rem 1rem; cursor: pointer; font: inherit; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+.hint { font-size: .85rem; color: #64748b; }
+#feed .item { padding: .75rem 0; border-bottom: 1px solid #e2e8f0; }
+#feed .meta { font-size: .8rem; color: #64748b; }
+#feed .msg { margin: .3rem 0 0; white-space: pre-wrap; }
+#compose-status { color: #b91c1c; min-height: 1.2rem; }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
