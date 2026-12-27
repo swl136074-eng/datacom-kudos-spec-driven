@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Datacom Kudos</title>
+  <link rel="stylesheet" href="/public/styles.css">
+</head>
+<body>
+  <header><h1>Datacom Kudos</h1><button id="logout" hidden>Sign out</button></header>
+  <main>
+    <section id="login-panel">
+      <h2>Sign in</h2>
+      <form id="login-form">
+        <label>Email <input type="email" id="email" required value="alice@datacom.example"></label>
+        <label>Password <input type="password" id="password" required value="password123"></label>
+        <button type="submit">Sign in</button>
+      </form>
+      <p class="hint">Demo: alice@datacom.example / password123 · admin@datacom.example / admin12345</p>
+    </section>
+    <section id="app" hidden>
+      <div class="grid">
+        <form id="composer" class="card">
+          <h2>Give kudos</h2>
+          <label>Colleague <select id="recipient" required></select></label>
+          <label>Message <textarea id="message" minlength="3" maxlength="500" required></textarea></label>
+          <small id="counter">0 / 500</small>
+          <button type="submit">Send kudos</button>
+          <p id="compose-status" role="status"></p>
+        </form>
+        <section class="card">
+          <h2>Recent kudos</h2>
+          <div id="feed"></div>
+          <button id="load-more" hidden>Load more</button>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="/public/app.js"></script>
+</body>
+</html>
